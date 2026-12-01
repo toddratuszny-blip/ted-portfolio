@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -20,16 +21,18 @@ export default function Header() {
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-12 items-start px-4 xl:px-0">
         <div className="col-span-12 text-center lg:col-span-11 lg:text-left">
-          {/* Mobile headline only */}
+          {/* Mobile headline */}
           <h1 className="font-sora text-[36px] font-bold leading-[1.08] tracking-tight text-black md:hidden">
-            <span className="block">Creative Direction.</span>
-            <span className="block text-primary">Brand Strategy.</span>
-            <span className="block">Marketing Integration.</span>
+            <span className="block">Brand Development.</span>
+            <span className="block text-primary">
+              Marketing Communications.
+            </span>
+            <span className="block">Creative & Digital Delivery.</span>
           </h1>
 
-          {/* Tablet/Desktop headline — unchanged */}
+          {/* Tablet/Desktop headline */}
           <h1 className="hidden font-sora font-bold leading-[1.1] tracking-tight text-black md:block md:text-[80px]">
-            Brand Strategy. <br className="hidden md:block" />
+            Brand Development. <br className="hidden md:block" />
             <span className="text-primary">Marketing Communications.</span>{" "}
             <br className="hidden md:block" />
             Creative & Digital Delivery.
