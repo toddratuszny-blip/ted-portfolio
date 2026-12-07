@@ -1,3 +1,4 @@
+
 export type SiteLink = {
   label: string;
   href: string;
@@ -77,11 +78,6 @@ export const MAIN_NAV_ITEMS: SiteNavItem[] = [
     href: "/casestudies",
     dropdown: CASE_STUDY_LINKS,
   },
-  {
-    label: "Resume",
-    href: SITE_CONFIG.contact.resumeUrl,
-    openInNewTab: true,
-  },
 ];
 
 export const FOOTER_NAV_ITEMS: SiteLink[] = [
@@ -90,11 +86,6 @@ export const FOOTER_NAV_ITEMS: SiteLink[] = [
   {
     label: "Case Studies",
     href: "/industrialbrand",
-  },
-  {
-    label: "Resume",
-    href: SITE_CONFIG.contact.resumeUrl,
-    openInNewTab: true,
   },
   {
     label: "Connect",
