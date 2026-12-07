@@ -1,3 +1,4 @@
+
 import ArrowRight from "../Icons/arrowright";
 import LinkedIn from "../Icons/linkedin";
 import Mail from "../Icons/mail";
@@ -20,14 +21,6 @@ const contactItems = [
     action: "View",
     openInNewTab: true,
   },
-  {
-    title: "Resume",
-    value: "Todd Ratuszny Resume",
-    href: SITE_CONFIG.contact.resumeUrl,
-    icon: <ArrowRight fill="currentColor" />,
-    action: "Open",
-    openInNewTab: true,
-  },
 ];
 
 export default function ContactUsForm() {
@@ -41,9 +34,7 @@ export default function ContactUsForm() {
         <p className="max-w-3xl text-[16px] leading-relaxed text-gray-700 md:text-[20px]">
           Email is the best way to reach me regarding remote creative, brand,
           and integrated marketing opportunities. You can also connect with me
-          on LinkedIn or review my resume for a more detailed overview of my
-          experience in creative direction, brand strategy, integrated
-          campaigns, and hands-on execution.
+          on LinkedIn to learn more about my professional experience.
         </p>
       </div>
 
